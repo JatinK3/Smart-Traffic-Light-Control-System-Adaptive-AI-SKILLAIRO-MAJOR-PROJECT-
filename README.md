@@ -28,11 +28,11 @@ The system is designed with modularity in mind:
 
 ```mermaid
 graph TD
-    A[Video Input Source] -->|Frame| B[src/detector.py]
-    B -->|Inference (YOLOv8)| C[Vehicle Counting & Classification]
-    C -->|Lane Counts| D[src/controller.py]
-    D -->|Density Data| E[Adaptive Algorithm]
-    E -->|Green Time| F[Streamlit Dashboard]
+    A[Video Input Source] -->|Frame| B["src/detector.py"]
+    B -->|"Inference (YOLOv8)"| C["Vehicle Counting & Classification"]
+    C -->|"Lane Counts"| D["src/controller.py"]
+    D -->|"Density Data"| E["Adaptive Algorithm"]
+    E -->|"Green Time"| F["Streamlit Dashboard"]
     F -->|Visualization| G[User Interface]
 ```
 
